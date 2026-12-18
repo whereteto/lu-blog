@@ -4,8 +4,8 @@
   "description": "  LuBlog forum",
   "main": "serv.js",
   "scripts": {
-    "start": "node serv.js",
-    "dev": "nodemon serv.js",
+    "start": "bun serv.js",
+    "dev": "bun --watch serv.js",
     "test": "echo \"no have xd\""
   },
   "keywords": [
@@ -18,11 +18,13 @@
   "author": "Lu",
   "license": "MIT",
   "dependencies": {
+    "@nxenjs/discord-rich-presence": "^1.0.0",
     "body-parser": "^1.20.2",
     "colors": "^1.4.0",
     "cors": "^2.8.5",
     "dotenv": "^16.3.1",
     "express": "^4.18.2",
+    "gradient-string": "^3.0.0",
     "set-terminal-title": "^1.0.1",
     "simple-git": "^4.0.2"
   },
